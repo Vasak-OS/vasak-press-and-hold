@@ -1,7 +1,7 @@
 {
 	"name": "vasak-press-and-hold",
 	"private": true,
-	"version": "0.4.5",
+	"version": "0.4.6",
 	"type": "module",
 	"scripts": {
 		"dev": "bunx --bun vite",
@@ -14,23 +14,32 @@
 		"format": "bunx --bun biome format --write ."
 	},
 	"dependencies": {
-		"@tailwindcss/vite": "^4.3.3",
-		"@tauri-apps/api": "^2.11.1",
-		"@tauri-apps/plugin-shell": "^2.3.6",
-		"@vasakgroup/plugin-config-manager": "^2.13.0",
-		"pinia": "^4.0.3",
-		"vue": "^3.5.43"
+		"@tailwindcss/vite": "^4.3.5",
+		"@tauri-apps/api": "~2.12.5",
+		"@tauri-apps/plugin-shell": "^2.6.0",
+		"@vasakgroup/plugin-config-manager": "^2.13.1",
+		"pinia": "^4.1.0",
+		"vue": "^3.5.47"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "^2.5.14",
-		"@tailwindcss/postcss": "^4.3.3",
-		"@tauri-apps/cli": "^2.11.5",
-		"@types/node": "^25.9.8",
-		"@vitejs/plugin-vue": "^6.0.9",
-		"postcss": "^8.5.28",
-		"tailwindcss": "^4.3.3",
+		"@biomejs/biome": "^2.6.10",
+		"@tailwindcss/postcss": "^4.3.5",
+		"@tauri-apps/cli": "~2.12.6",
+		"@types/node": "^25.9.12",
+		"@vitejs/plugin-vue": "^6.1.1",
+		"postcss": "^8.5.34",
+		"tailwindcss": "^4.3.5",
 		"typescript": "^5.9.3",
-		"vite": "^7.3.6",
-		"vue-tsc": "^3.3.11"
+		"vite": "^7.3.8",
+		"vue-tsc": "^3.4.1"
+	},
+	"vasak": {
+		"bibliotecasAtrasadas": {
+			"@tauri-apps/api": "La 2.13 va con el crate tauri 2.13, que todavía no resuelve: tauri-plugin y tauri-build fijan tauri-utils ~2.10, y el CLI de Tauri corta la compilación si el paquete de npm y el crate no coinciden en major.minor. Se saca cuando salgan los plugins y tauri-build compatibles con tauri 2.13 (cargo update -p tauri --precise 2.13.0 resuelve sin conflicto).",
+			"@tauri-apps/cli": "Va junto con @tauri-apps/api y el crate tauri: la 2.13 espera tauri 2.13. Misma condición de salida."
+		}
+	},
+	"overrides": {
+		"@tauri-apps/api": "~2.12.5"
 	}
 }
