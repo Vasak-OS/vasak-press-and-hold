@@ -1,7 +1,7 @@
 {
 	"name": "vasak-press-and-hold",
 	"private": true,
-	"version": "0.4.6",
+	"version": "0.4.7",
 	"type": "module",
 	"scripts": {
 		"dev": "bunx --bun vite",
@@ -25,7 +25,7 @@
 		"@biomejs/biome": "^2.6.10",
 		"@tailwindcss/postcss": "^4.3.5",
 		"@tauri-apps/cli": "~2.12.6",
-		"@types/node": "^25.9.12",
+		"@types/node": "^26.6.11",
 		"@vitejs/plugin-vue": "^6.1.1",
 		"postcss": "^8.5.34",
 		"tailwindcss": "^4.3.5",
